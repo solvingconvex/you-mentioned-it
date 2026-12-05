@@ -20,7 +20,7 @@ Open http://localhost:8080. Without a Gemini API key, it runs on made-up example
 
 To use the real Gemini, copy `.env.example` to `.env` and paste your key there.
 
-## Where Gemini is
+## Core Gemini Workflows
 
 All Gemini code is in [src/gemini](src/gemini/README.md), and a test keeps it there.
 
