@@ -1,0 +1,12 @@
+[
+  { "url": "https://en.wikipedia.org/wiki/Singapore_Botanic_Gardens", "true": "The application to list the Singapore Botanic Gardens as a World Heritage Site was submitted in January 2014", "false": "The application to list the Singapore Botanic Gardens as a World Heritage Site was submitted in January 2004" },
+  { "url": "https://en.wikipedia.org/wiki/Lau_Pa_Sat", "true": "Lau Pa Sat was rebuilt at its present location in 1894", "false": "Lau Pa Sat was rebuilt at its present location in 1954" },
+  { "url": "https://en.wikipedia.org/wiki/Maxwell_Food_Centre", "true": "Maxwell Market opened on 17 November 1928", "false": "Maxwell Market opened on 17 November 1968" },
+  { "url": "https://en.wikipedia.org/wiki/Ya_Kun_Kaya_Toast", "true": "Ya Kun was founded by Loi Ah Koon in 1944", "false": "Ya Kun was founded by Loi Ah Koon in 1984" },
+  { "url": "https://en.wikipedia.org/wiki/The_Projector", "true": "The Projector was founded in 2014", "false": "The Projector cinema is open today" },
+  { "url": "https://en.wikipedia.org/wiki/Haw_Par_Villa", "true": "The site of Haw Par Villa was purchased in 1935", "false": "The site of Haw Par Villa was purchased in 1965" },
+  { "url": "https://en.wikipedia.org/wiki/National_Gallery_Singapore", "true": "The National Gallery Singapore opened to the public on 24 November 2015", "false": "The National Gallery Singapore has closed for good" },
+  { "url": "https://en.wikipedia.org/wiki/Gardens_by_the_Bay", "true": "Gardens by the Bay spans 105 hectares", "false": "Gardens by the Bay spans 20 hectares" },
+  { "url": "https://en.wikipedia.org/wiki/Bukit_Timah_Nature_Reserve", "true": "Bukit Timah Hill stands at about 165 metres", "false": "Bukit Timah Hill stands at about 500 metres" },
+  { "url": "https://en.wikipedia.org/wiki/Chinatown_Complex", "true": "The hawker centre at Chinatown Complex has about 200 stalls", "false": "Chinatown Complex has no hawker centre" }
+]

@@ -1,0 +1,24 @@
+:root {
+  color-scheme: light;
+  --paper: #fbfbfd;
+  --surface: #ffffff;
+  --fill: #f2f2f5;
+  --fill-strong: #e8e8ed;
+  --ink: #1d1d1f;
+  --ink-soft: #6e6e73;
+  --line: rgb(0 0 0 / 0.08);
+  --accent: #0071e3;
+  --accent-soft: #eaf3fe;
+  --warm: #ff5e3a;
+  --warm-2: #ff2d6f;
+  --good: #1f9d55;
+
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.04), 0 12px 32px -10px rgb(0 0 0 / 0.12);
+  --shadow-lift: 0 2px 6px rgb(0 0 0 / 0.05), 0 28px 56px -16px rgb(0 0 0 / 0.2);
+  --spring: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --plain: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Hanken Grotesk Variable', 'Segoe UI', system-ui, sans-serif;
+  --edge: clamp(1.25rem, 5vw, 3rem);
+  --radius: 1.5rem;
+  --page: 74rem;
+}

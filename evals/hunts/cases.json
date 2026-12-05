@@ -1,0 +1,10 @@
+[
+  { "who": "Mum", "theirWords": "I miss the old-style charcoal kaya toast, the thin brown kind", "thing": "charcoal kaya toast", "clues": ["Thin brown bread"] },
+  { "who": "Dad", "theirWords": "I haven't played a proper game of carrom since school", "thing": "a carrom board", "clues": [] },
+  { "who": "Ah Ma", "theirWords": "Last time got putu piring with the melted gula melaka inside", "thing": "putu piring", "clues": ["Melted palm sugar inside"] },
+  { "who": "My wife", "theirWords": "I'd love to hold a vinyl of Teresa Teng one day", "thing": "a Teresa Teng record", "clues": ["On vinyl"] },
+  { "who": "Grandpa", "theirWords": "We used to drink ice ball with rose syrup", "thing": "ice ball", "clues": ["With rose syrup", "Held by hand"] },
+  { "who": "My sister", "theirWords": "Remember the dragon playground? I wonder if it's still there", "thing": "the dragon playground", "clues": ["From the 1980s", "In Toa Payoh"] },
+  { "who": "Auntie May", "theirWords": "No one makes kueh lapis by hand, layer by layer, any more", "thing": "handmade kueh lapis", "clues": ["Baked layer by layer"] },
+  { "who": "My boyfriend", "theirWords": "That traditional biscuit shop with the big tins was the best part of visiting my nan", "thing": "biscuits from big tins", "clues": ["Iced gem biscuits", "Sold by weight"] }
+]
