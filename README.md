@@ -113,4 +113,4 @@ Two ideas: Gemini Audio hears and speaks, and Managed Agents go and find it. Onl
 
 ## Read more
 
-[How we use Gemini](docs/how-we-use-gemini.md) · [Architecture](docs/architecture.md) · [Demo script](docs/demo-script.md) · [Full spec](SPEC.md)
+[How we use Gemini](docs/how-we-use-gemini.md) · [Architecture](docs/architecture.md) · [Demo script](docs/demo-script.md)
