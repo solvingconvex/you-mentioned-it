@@ -92,10 +92,6 @@ The agent does not mark its own work. A second call to `gemini-4-hydrogen` with 
 
 Two ideas: Gemini Audio hears and speaks, and Managed Agents go and find it. Only `src/gemini` imports the Gemini SDK, and [a test](tests/gemini-boundary.test.ts) makes sure of it.
 
-## The hard part
-
-It must never send you across town to a shop that's closed. A second Gemini opens every source and copies out the sentence that proves each claim. If it can't, the agent gets the reason and tries again, up to three times. If it's still unproven, the app tells you to call first.
-
 ## Commands
 
 | Command | Does |
