@@ -34,7 +34,7 @@ All Gemini code is in [src/gemini](src/gemini/README.md), and a test keeps it th
 
 ## How it looks, and what Gemini does at each step
 
-One voice note from Mum, followed from start to finish. The labels in the top left of each picture name the Gemini step.
+One voice note from Mum, followed from start to finish. Every picture is the real app, and every answer in it came from a real search.
 
 ### 1. Home
 
@@ -66,7 +66,7 @@ If it can't be done today, the agent sets a trigger for 6am each morning in your
 
 ![The answer, with the time left today](docs/images/answer.jpg)
 
-Where to go, what to ask for, and how long it's still open today.
+Where to go, what to ask for, the price, and how long it's still open today.
 
 ### 6. How we know
 
@@ -88,7 +88,16 @@ The agent does not mark its own work. A second call to `gemini-4-hydrogen` with 
 
 ### Where the code is
 
-![The src/gemini folder](docs/images/code.jpg)
+```
+src/gemini/
+├── voice/              Gemini Audio
+│   ├── live/           gemini-4-live: talks while it searches
+│   ├── listen/         gemini-4-hydrogen + gemini-3.5-transcribe: hears what mattered
+│   └── speak/          gemini-3.8-flash-tts: voices the family notes
+├── managed-agents/     Managed Agent: searches, reads, looks again at 6am
+│   └── sandbox/.agents/  its instructions and skill
+└── proof/              gemini-4-hydrogen + URL context: checks every source
+```
 
 Two ideas: Gemini Audio hears and speaks, and Managed Agents go and find it. Only `src/gemini` imports the Gemini SDK, and [a test](tests/gemini-boundary.test.ts) makes sure of it.
 
